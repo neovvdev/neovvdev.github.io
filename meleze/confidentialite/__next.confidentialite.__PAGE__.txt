@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/meleze/_next/static/chunks/1-33t-iuioqj6.js"
+4:"/meleze/_next/static/chunks/2jzq3pk3ry2k5.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[22016,["$3","$4"],""]
+c:I[97367,["$3","$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3","$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"papier","style":{"paddingBlock":"clamp(140px, 18vh, 200px) var(--rythme)"},"children":["$","div",null,{"className":"page texte","children":[["$","h1",null,{"className":"t-titre1","children":"Confidentialité"}],["$","div",null,{"className":"mesure","style":{"marginTop":32},"children":[["$","p",null,{"children":"Cette page explique ce que le site fait des informations que vous lui confiez."}],["$","h2",null,{"children":"Ce que nous recueillons"}],["$","p",null,{"children":"Uniquement ce que vous écrivez dans le formulaire de demande de visite : votre nom, votre adresse e-mail, et si vous le souhaitez votre téléphone, la maison qui vous intéresse et un message."}],["$","h2",null,{"children":"Ce que nous en faisons"}],["$","p",null,{"children":"Ces informations servent à vous rappeler pour convenir d'une visite. Elles ne sont ni revendues ni transmises à d'autres sociétés. Elles sont conservées au plus trois ans après notre dernier échange."}],["$","h2",null,{"children":"Cookies et mesure d'audience"}],["$","p",null,{"children":"Le site ne dépose aucun cookie et n'utilise aucun outil de suivi. C'est pourquoi aucun bandeau ne vous est présenté."}],["$","h2",null,{"children":"Vos droits"}],["$","p",null,{"children":["Vous pouvez demander à consulter, corriger ou effacer vos informations en écrivant à ",["$","a",null,{"href":"mailto:visites@meleze.example","children":"visites@meleze.example"}],". Vous pouvez aussi saisir la CNIL si vous estimez que vos droits ne sont pas respectés."]}],["$","p",null,{"style":{"marginTop":"2.4em"},"children":["$","$Lb",null,{"href":"/","children":"Revenir à l'accueil"}]}]]}]]}]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+1:[["children",{"s":"confidentialite","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b1b2b"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Confidentialité — Mélèze"}],["$","meta","1",{"name":"description","content":"Mélèze réunit cinq maisons d'architecte sur la rive nord du lac de Vaujour, à 1 180 m d'altitude. Visitez la maison Ambre pièce par pièce, puis demandez une visite sur place."}],["$","meta","2",{"name":"application-name","content":"Mélèze"}],["$","link","3",{"rel":"manifest","href":"/meleze/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","link","5",{"rel":"canonical","href":"https://neovvdev.github.io/meleze/confidentialite/"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"property":"og:title","content":"Mélèze — Cinq maisons au bord du lac de Vaujour"}],["$","meta","8",{"property":"og:description","content":"Mélèze réunit cinq maisons d'architecte sur la rive nord du lac de Vaujour, à 1 180 m d'altitude. Visitez la maison Ambre pièce par pièce, puis demandez une visite sur place."}],["$","meta","9",{"property":"og:url","content":"https://neovvdev.github.io/meleze/"}],["$","meta","10",{"property":"og:site_name","content":"Mélèze"}],["$","meta","11",{"property":"og:locale","content":"fr_FR"}],["$","meta","12",{"property":"og:image","content":"https://neovvdev.github.io/meleze/media/partage.jpg"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"Les maisons Mélèze éclairées au bord du lac, à la tombée de la nuit."}],["$","meta","16",{"property":"og:type","content":"website"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"Mélèze — Cinq maisons au bord du lac de Vaujour"}],["$","meta","19",{"name":"twitter:description","content":"Mélèze réunit cinq maisons d'architecte sur la rive nord du lac de Vaujour, à 1 180 m d'altitude. Visitez la maison Ambre pièce par pièce, puis demandez une visite sur place."}],["$","meta","20",{"name":"twitter:image","content":"https://neovvdev.github.io/meleze/media/partage.jpg"}],["$","link","21",{"rel":"icon","href":"/meleze/icon.svg?icon.26p84l884ba_d.svg","sizes":"any","type":"image/svg+xml"}],["$","$L14","22",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$9"}},"a":"$@16","u":"$@17","b":"bQIVOjFL4unmyZwL_YxCp"}
+e:null
+17:true
+9:300
+9:C
+16:0
+7:"$undefined"
+15:"$undefined"
+f:"$undefined"

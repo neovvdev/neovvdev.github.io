@@ -1,0 +1,5 @@
+:HL["/meleze/_next/static/chunks/2c9r_1xotpayi.css","style"]
+:HL["/meleze/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"mentions-legales","h":64,"c":"$Q2"}]]
+0:{"b":"bQIVOjFL4unmyZwL_YxCp","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

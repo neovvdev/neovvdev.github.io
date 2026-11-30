@@ -720,7 +720,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
       <div>
         <div class="eyebrow reveal">Catalogue</div>
         <h2 class="reveal" style="--d:.08s">Toutes mes réalisations</h2>
-        <p class="sub reveal" style="--d:.14s">Les nouveaux projets arrivent bientôt.</p>
+        <p class="sub reveal" style="--d:.14s">Clique sur un projet pour le voir en détail. D'autres arrivent bientôt.</p>
       </div>
     </div>
     <div class="tools reveal">
@@ -972,6 +972,11 @@ html.has-cur input,html.has-cur textarea{cursor:text}
 
   /* projets clients + fenêtre média */
   var PROJ={
+    meleze:{kicker:'CONCEPT INDÉPENDANT · SITE WEB',title:'Mélèze',
+      desc:'Un site vitrine immersif pour un programme immobilier haut de gamme. Le programme, le lieu et les maisons sont fictifs : c\'est un concept de démonstration, pas une commande d\'agence. Les images sont des rendus 3D réalisés dans Blender.',
+      rows:[['Type','Site vitrine immersif'],['Rôle','Conception, 3D et développement'],['Visite','Intérieur parcouru au défilement'],['Vues à 360°','Six points de vue reliés'],['Formulaire','Démonstration : rien n\'est envoyé']],
+      tags:['Next.js','TypeScript','GSAP','WebGL','Blender'],link:'meleze/',
+      media:[['medias/meleze/heros.webp','medias/meleze/heros.webp'],['medias/meleze/visite.webp','medias/meleze/visite.webp'],['medias/meleze/360.webp','medias/meleze/360.webp'],['medias/meleze/maisons.webp','medias/meleze/maisons.webp'],['medias/meleze/plans.webp','medias/meleze/plans.webp'],['medias/meleze/detail.webp','medias/meleze/detail.webp']]}
   };
   var modal=document.getElementById('modal'), lastFocus=null;
   function showMedia(p,idx){
@@ -998,8 +1003,12 @@ html.has-cur input,html.has-cur textarea{cursor:text}
   document.addEventListener('click',function(e){ var b=e.target.closest('[data-p]'); if(b) openProj(b.dataset.p); });
 
   /* catalogue */
-  var CATS=['Tous','Projets réalisés','Roblox'];
-  var ITEMS=[];
+  var CATS=['Tous','Projets réalisés','Sites web','Roblox'];
+  var ITEMS=[
+    {t:'Mélèze',c:['Sites web','Projets réalisés'],role:'Conception, 3D et développement',
+     d:'Site vitrine immersif pour un programme immobilier : visite intérieure au défilement, vues à 360° et demande de visite. Concept indépendant, programme fictif.',
+     tags:['Next.js','TypeScript','GSAP','WebGL','Blender'],img:'medias/meleze/heros.webp',p:'meleze'}
+  ];
   var cur='Tous', fe=document.getElementById('filters'), gr=document.getElementById('grid'), qi=document.getElementById('q'), ce=document.getElementById('count');
   fe.innerHTML=CATS.map(function(c){ return '<button class="chip" type="button" aria-pressed="'+(c===cur)+'" data-c="'+c+'">'+c+'</button>'; }).join('');
   function setCat(c){ cur=c; fe.querySelectorAll('.chip').forEach(function(x){ x.setAttribute('aria-pressed', x.dataset.c===c); }); render(); }
