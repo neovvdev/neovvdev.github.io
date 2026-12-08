@@ -3,6 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){
+  var l=null;
+  try{ var q=new URLSearchParams(location.search).get('lang'); if(q==='fr'||q==='en'){ l=q; localStorage.setItem('neovv_lang',q); } else { l=localStorage.getItem('neovv_lang'); } }catch(e){}
+  if(l!=='fr'&&l!=='en') l=/^fr\b/i.test(navigator.language||'')?'fr':'en';
+  window.NEOVV_LANG=l; document.documentElement.lang=l;
+  var D={"PASSER ↵": "SKIP ↵", "ACCUEIL": "HOME", "Navigation principale": "Main navigation", "Neovv, retour à l'accueil": "Neovv, back to home", "Projets": "Projects", "Parcours": "Journey", "Avis": "Reviews", "DISPONIBLE": "AVAILABLE", "Démarrer un projet": "Start a project", "Je crée des jeux, des bots et des visuels.": "I build games, bots and visuals.", "Développement Roblox et Discord, sites web, graphisme, motion design et montage. Des projets propres, testés et livrés dans les temps.": "Roblox and Discord development, websites, graphic design, motion design and video editing. Clean, tested projects, delivered on time.", "Voir mes projets": "See my work", "Me contacter": "Contact me", "Profil": "Profile", "Développeur · Créateur": "Developer · Creator", "Passionné par la création de jeux et d'outils, je conçois des systèmes Roblox, des bots Discord et des sites web pensés pour être simples à utiliser et solides à faire évoluer.": "I love building games and tools. I design Roblox systems, Discord bots and websites that are easy to use and solid enough to grow.", "Langages préférés": "Favourite languages", "Moteurs": "Engines", "Spécialités": "Specialties", "Systèmes de jeu · Bots · Builder": "Game systems · Bots · Building", "RÉPONSE EN QUELQUES HEURES": "REPLIES WITHIN A FEW HOURS", "SITES WEB": "WEBSITES", "MONTAGE": "VIDEO EDITING", "Stack technique": "Tech stack", "Ce que je code": "What I code", "Les langages et outils que j'utilise au quotidien.": "The languages and tools I use every day.", "MOTEURS": "ENGINES", "Langages": "Languages", "CE QUE J'ÉCRIS": "WHAT I WRITE", "INTERFACES WEB": "WEB INTERFACES", "SERVEURS & API": "SERVERS & APIS", "Outils": "Tools", "AU QUOTIDIEN": "EVERY DAY", "Déploiement": "Deployment", "MISE EN LIGNE": "HOSTING", "Sécurité": "Security", "BONNES PRATIQUES": "BEST PRACTICES", "Anti-exploit Roblox": "Roblox anti-exploit", "Permissions & rôles": "Permissions & roles", "Variables d'environnement": "Environment variables", "Validation des entrées": "Input validation", "Autres": "Other", "EN PLUS": "EXTRAS", "IA & prompts": "AI & prompts", "Montage vidéo": "Video editing", "Démonstration de code": "Code demo", "Choisir le langage": "Choose a language", "Rejouer l'animation": "Replay the animation", "Prêt": "Ready", "Aucun message pour l'instant": "No messages yet", "Joueur": "Player", "aujourd'hui": "today", "a utilisé": "used", "COMMANDES": "COMMANDS", "Envoyer un message": "Send a message", "Entrée": "Enter", "Joueurs": "Players", "SANTÉ": "HEALTH", "En attente du lancement…": "Waiting to start…", "<span>#</span>commandes": "<span>#</span>commands", "Aperçu en jeu": "In-game preview", "SERVEUR DE TEST": "TEST SERVER", "Envoyer un message dans #commandes": "Message #commands", "Écriture…": "Writing…", "Déploiement…": "Deploying…", "Commande déployée": "Command deployed", "Commande": "Command", "déployée": "deployed", "Lancement du test…": "Starting the test…", "Lancement du serveur local…": "Starting the local server…", "Test en cours": "Test running", "Toutes mes réalisations": "All my work", "Clique sur un projet pour le voir en détail. D'autres arrivent bientôt.": "Click a project to see it in detail. More coming soon.", "Rechercher un projet ou une techno…": "Search a project or a technology…", "Rechercher un projet": "Search projects", "Filtrer par catégorie": "Filter by category", "Tous": "All", "Projets réalisés": "Completed projects", "Sites web": "Websites", "RÉSULTAT": "RESULT", "Aucun projet ne correspond à cette recherche.": "No project matches this search.", "Afficher tout": "Show all", "VIDÉO": "VIDEO", "En préparation": "Coming soon", "Voir le projet": "View project", "Mon rôle :": "My role:", "Ton projet pourrait être le prochain": "Your project could be next", "Les réalisations arrivent bientôt. En attendant, parlons de ton idée.": "More work is on the way. In the meantime, let's talk about your idea.", "Voir le site en ligne ↗": "View the live site ↗", "Voir la vidéo": "Watch the video", "Fermer": "Close", "Médias du projet": "Project media", "Conception, 3D et développement": "Design, 3D and development", "Site vitrine immersif pour un programme immobilier : visite intérieure au défilement, vues à 360° et demande de visite. Concept indépendant, programme fictif.": "Immersive showcase site for a real-estate development: scroll-driven interior tour, 360° views and a viewing request form. Independent concept, fictional development.", "CONCEPT INDÉPENDANT · SITE WEB": "INDEPENDENT CONCEPT · WEBSITE", "Un site vitrine immersif pour un programme immobilier haut de gamme. Le programme, le lieu et les maisons sont fictifs : c'est un concept de démonstration, pas une commande d'agence. Les images sont des rendus 3D réalisés dans Blender.": "An immersive showcase site for a high-end real-estate development. The development, the location and the houses are fictional: it's a demo concept, not an agency commission. The images are 3D renders made in Blender.", "Type": "Type", "Site vitrine immersif": "Immersive showcase site", "Rôle": "Role", "Visite": "Tour", "Intérieur parcouru au défilement": "Interior explored as you scroll", "Vues à 360°": "360° views", "Six points de vue reliés": "Six linked viewpoints", "Formulaire": "Form", "Démonstration : rien n'est envoyé": "Demo only: nothing is sent", "Lobby cité grecque": "Greek city lobby", "PROJET CLIENT · MINECRAFT": "CLIENT PROJECT · MINECRAFT", "Le lobby d’un serveur Minecraft privé : une cité grecque sur une colline, avec son acropole et son Parthénon, un théâtre, une grande place à fontaine, des maisons et des sentiers pour aller partout. Les bâtiments sont générés en Python puis collés sur le serveur avec FastAsyncWorldEdit, sans écraser les retouches faites à la main. Images : rendus 3D réalisés à partir des fichiers de la map.": "The lobby of a private Minecraft server: a Greek city on a hill, with its acropolis and Parthenon, a theatre, a large square with a fountain, houses and paths leading everywhere. The buildings are generated in Python and pasted onto the server with FastAsyncWorldEdit, without overwriting the hand-made touch-ups. Images: 3D renders made from the map files.", "Map & génération par scripts": "Map & script-based generation", "Lieux": "Locations", "Acropole · théâtre · grande place · maisons": "Acropolis · theatre · main square · houses", "Retours client": "Client feedback", "3 séries intégrées": "3 rounds applied", "Cité grecque pour un serveur Minecraft : acropole, théâtre, grande place à fontaine, maisons et sentiers.": "Greek city for a Minecraft server: acropolis, theatre, large square with a fountain, houses and paths.", "Projet client": "Client project", "Collection château": "Castle collection", "PROJET PERSONNEL · 3D": "PERSONAL PROJECT · 3D", "Un kit de dix props d'architecture médiévale pensés pour aller ensemble : fenêtre gothique à vitraux, rosace, fenêtre à volets, fenêtre de tour à balcon, porte de château, trône, lustre en fer forgé, gargouille, torche murale et fontaine. Les concepts et les maillages de base sont générés avec Meshy AI, puis chaque modèle est nettoyé, mis à l'échelle réelle et rendu dans Blender (Cycles). Chaque pièce existe en rendu final, en argile et en maillage.": "A kit of ten medieval architecture props designed to work together: stained-glass gothic window, rose window, shuttered window, tower window with balcony, castle door, throne, wrought-iron chandelier, gargoyle, wall torch and fountain. The concepts and base meshes are generated with Meshy AI, then each model is cleaned up, scaled to real-world size and rendered in Blender (Cycles). Every piece comes as a final render, a clay render and a wireframe.", "Pièces": "Pieces", "10 props assortis": "10 matching props", "Géométrie": "Geometry", "40 000 triangles environ par pièce": "About 40,000 triangles per piece", "PBR : couleur, rugosité, métal, normal": "PBR: colour, roughness, metallic, normal", "Direction artistique, génération 3D et rendu": "Art direction, 3D generation and rendering", "Dix props d'architecture médiévale : fenêtres gothiques, rosace, porte, trône, gargouille, lustre… Textures PBR, prêts pour Roblox, Unity ou Unreal.": "Ten medieval architecture props: gothic windows, rose window, door, throne, gargoyle, chandelier… PBR textures, ready for Roblox, Unity or Unreal.", "PROJET PERSONNEL · ADD-ON BLENDER": "PERSONAL PROJECT · BLENDER ADD-ON", "Un add-on pour Blender 5 qui fait le travail répétitif à ta place et t'apprend en même temps. Un panneau à 9 onglets : effets VFX en 1 clic (feu, fumée, explosion, aura, éclair, portail, glow…) avec leurs réglages, animations toutes faites et boucles, rigs humain et quadrupède avec IK et cycles de marche, rig Roblox R15 avec animations et export FBX vérifié, plus 21 leçons qui se valident toutes seules et un thème « Améthyste » en 1 clic qui rend l'interface plus agréable. Un champ « Que veux-tu faire ? » lance la bonne action à partir d'un mot.": "An add-on for Blender 5 that does the repetitive work for you and teaches you along the way. A 9-tab panel: one-click VFX (fire, smoke, explosion, aura, lightning, portal, glow…) with their settings, ready-made animations and loops, human and quadruped rigs with IK and walk cycles, a Roblox R15 rig with animations and a checked FBX export, plus 21 self-validating lessons and a one-click “Amethyst” theme that makes the interface nicer to use. A “What do you want to do?” field runs the right action from a single word.", "Onglets": "Tabs", "VFX · Animation · Rig · Roblox · Leçons…": "VFX · Animation · Rig · Roblox · Lessons…", "Effets VFX": "VFX effects", "11, avec curseurs reliés aux vrais paramètres": "11, with sliders linked to the real parameters", "Rig R15, 5 animations, export FBX": "R15 rig, 5 animations, FBX export", "Tests": "Tests", "69 tests automatisés dans Blender 5.3": "69 automated tests in Blender 5.3", "Conception et développement": "Design and development", "Add-on Blender qui automatise les tâches longues en 1 clic, avec son propre thème : 11 effets VFX, rigs humain et animal, cycles de marche, rig et export Roblox R15, 21 leçons guidées.": "Blender add-on that automates long tasks in one click, with its own theme: 11 VFX effects, human and animal rigs, walk cycles, Roblox R15 rig and export, 21 guided lessons.", "Ce que je construis.": "What I build.", "Du script au visuel, je m'occupe du projet de l'idée jusqu'à la livraison.": "From scripts to visuals, I take your project from idea to delivery.", "Scripts & systèmes Roblox": "Roblox scripts & systems", "Combat, inventaire, boutique, sauvegarde des données : des systèmes propres et optimisés.": "Combat, inventory, shop, data saving: clean, optimised systems.", "Interfaces Roblox": "Roblox interfaces", "Menus, HUD et boutiques adaptés au PC comme au mobile.": "Menus, HUDs and shops built for PC and mobile.", "Bots & serveurs Discord": "Discord bots & servers", "Bots sur mesure et serveurs clés en main : rôles, salons, modération.": "Custom bots and ready-to-use servers: roles, channels, moderation.", "Sites vitrines et portfolios rapides, adaptés au mobile.": "Fast, mobile-friendly showcase sites and portfolios.", "Graphisme, motion & montage": "Graphics, motion & editing", "Logos, bannières, intros animées et vidéos pour tes réseaux.": "Logos, banners, animated intros and videos for your socials.", "Maps & lobbys Minecraft": "Minecraft maps & lobbies", "Lobbys, spawns et bâtiments pour serveurs, générés par scripts et posés avec WorldEdit.": "Lobbies, spawns and buildings for servers, generated with scripts and placed with WorldEdit.", "Parcours & expérience": "Journey & experience", "Premiers bots Discord": "First Discord bots", "Développeur de bots": "Bot developer", "Découverte de la programmation avec mes premiers bots : commandes, automatisation et gestion de serveurs.": "Discovered programming with my first bots: commands, automation and server management.", "Premiers pas sur Roblox Studio": "First steps in Roblox Studio", "Développeur Roblox": "Roblox developer", "Apprentissage du Luau et création de mes premiers systèmes de jeu.": "Learned Luau and built my first game systems.", "Création de maps et participation à des projets de jeux Roblox.": "Built maps and contributed to Roblox game projects.", "Lancement en freelance": "Going freelance", "Développeur & créateur indépendant": "Independent developer & creator", "Ouverture aux commandes : Roblox, Discord, web et design.": "Open for commissions: Roblox, Discord, web and design.", "Avis clients": "Client reviews", "Ce que disent mes clients": "What my clients say", "Tu as travaillé avec moi ? Laisse ton avis, il sera vérifié avant d'être publié.": "Worked with me? Leave a review. It will be checked before it goes live.", "AUCUN AVIS POUR L'INSTANT": "NO REVIEWS YET", " AVIS VÉRIFIÉ": " VERIFIED REVIEW", "Laisse ton avis": "Leave a review", "Ça prend moins d'une minute.": "It takes less than a minute.", "Ta note": "Your rating", "Note sur 5": "Rating out of 5", "Ton pseudo": "Your username", "Pseudo Discord ou Roblox": "Discord or Roblox username", "Type de projet": "Project type", "Système Roblox": "Roblox system", "Map Roblox": "Roblox map", "Interface Roblox": "Roblox interface", "Bot Discord": "Discord bot", "Serveur Discord": "Discord server", "Site web": "Website", "Graphisme": "Graphic design", "Montage / motion": "Editing / motion", "Autre": "Other", "Ton avis": "Your review", "Comment s'est passé le projet ?": "How did the project go?", "Publier mon avis": "Post my review", "Merci pour ton avis !": "Thanks for your review!", " étoiles sur 5": " stars out of 5", " étoile": " star", "Sois le premier à donner ton avis": "Be the first to leave a review", "Tu as travaillé avec moi ? Ton retour aide les prochains clients.": "Worked with me? Your feedback helps future clients.", "En attente de validation": "Pending approval", "Choisis une note.": "Pick a rating.", "Indique ton pseudo.": "Enter your username.", "Écris au moins quelques mots (10 caractères).": "Write at least a few words (10 characters).", "Lance ton projet.": "Start your project.", "Trois clics pour décrire ton besoin, et je reviens vers toi avec une proposition claire.": "A few clicks to describe what you need, and I'll get back to you with a clear proposal.", "DISPONIBLE POUR DE NOUVEAUX PROJETS": "AVAILABLE FOR NEW PROJECTS", "RÉPONSE EN GÉNÉRAL EN QUELQUES HEURES": "USUALLY REPLIES WITHIN A FEW HOURS", "Quel type de projet ?": "What kind of project?", "Quel budget ?": "What's your budget?", "Pour quand ?": "When do you need it?", "Délai": "Deadline", "Décris ton idée": "Describe your idea", "Le contexte, ce que tu veux obtenir, des exemples si tu en as.": "The context, what you want to achieve, examples if you have any.", "Ex : un système de boutique pour mon jeu Roblox, avec une interface mobile…": "E.g. a shop system for my Roblox game, with a mobile UI…", "Comment te recontacter ?": "How can I reach you?", "Moyen de contact": "Contact method", "Ton pseudo Discord": "Your Discord username", "ton@email.com": "you@email.com", "Récapitulatif du brief": "Brief summary", "Ton brief": "Your brief", "Il se remplit au fur et à mesure.": "It fills in as you go.", "Projet": "Project", "Ton idée apparaîtra ici.": "Your idea will appear here.", "Envoyer le brief": "Send the brief", "Script Roblox": "Roblox script", "Moins de 50 €": "Under €50", "50 – 150 €": "€50 – 150", "150 – 500 €": "€150 – 500", "500 € et plus": "€500+", "À définir": "To be discussed", "1 à 2 semaines": "1 to 2 weeks", "E-mail": "Email", "le type de projet": "the project type", "ton idée": "your idea", "ton contact": "your contact details", "Il manque encore : ": "Still missing: ", "L'envoi direct sera activé à la mise en ligne du site. En attendant, copie ton brief et envoie-le-moi sur Discord : <b>y._.okoso</b>.": "Direct sending isn't switched on yet. In the meantime, copy your brief and send it to me on Discord: <b>y._.okoso</b>.", "Copier le brief": "Copy the brief", "Brief copié ✓": "Brief copied ✓", "Copie impossible ici": "Can't copy here", "Développeur Roblox et Discord, créateur de sites et de visuels.": "Roblox and Discord developer, creator of websites and visuals.", "Réseaux": "Socials", "CONÇU ET DÉVELOPPÉ PAR NEOVV": "DESIGNED AND BUILT BY NEOVV", "Accueil": "Home", "Démo": "Demo", "Ouvrir l'assistant": "Open the assistant", "Assistant Neovv": "Neovv Assistant", "RÉPONSES AUTOMATIQUES": "AUTOMATED ANSWERS", "EFFACER": "CLEAR", "Pose ta question…": "Ask your question…", "Ta question": "Your question", "Envoyer": "Send", "Envoyer un brief": "Send a brief", "Voir les projets": "See projects", "Voir les avis": "See reviews", "Voir les services": "See services", "Voir le parcours": "See journey", "Salut ! 👋 Je suis l'assistant de Neovv, avec des réponses préparées. Choisis une question ci-dessous ou écris la tienne.": "Hi! 👋 I'm Neovv's assistant, with ready-made answers. Pick a question below or type your own.", "Langue du site": "Site language"};
+  window.NEOVV_DICT=D; window.NEOVV_HTML={".hero h1": "I build <em>games</em>, <em>bots</em> and visuals."};
+  window._d=function(t){ return (l==='en' && Object.prototype.hasOwnProperty.call(D,t)) ? D[t] : t; };
+})();
+</script>
+<link rel="alternate" hreflang="fr" href="https://neovvdev.github.io/?lang=fr">
+<link rel="alternate" hreflang="en" href="https://neovvdev.github.io/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://neovvdev.github.io/">
 <title>Neovv — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -536,6 +550,14 @@ html.has-cur input,html.has-cur textarea{cursor:text}
 .ch-form button:disabled{opacity:.4;cursor:default}
 @media (max-width:520px){#chat{right:16px;bottom:88px}#chat-fab{right:16px;bottom:16px}}
 
+
+/* sélecteur de langue du site */
+.sitelang{display:flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line2);border-radius:999px;background:rgba(17,20,27,.85);font-family:var(--mono);font-size:12px;letter-spacing:.08em}
+.sitelang button{appearance:none;border:0;background:none;font:inherit;letter-spacing:inherit;color:var(--dim);padding:6px 10px;border-radius:999px;cursor:pointer;transition:color .2s,background .2s}
+.sitelang button:hover{color:var(--strong)}
+.sitelang button[aria-pressed="true"]{background:var(--accent);color:#0B0D12;font-weight:700}
+.sitelang button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:520px){.sitelang button{padding:5px 8px}.right{gap:10px}}
 </style>
 </head>
 <body>
@@ -592,6 +614,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
         <a href="#contact">Contact</a>
       </div>
       <div class="right">
+        <div class="sitelang" role="group" aria-label="Langue du site"><button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button><button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button></div>
         <span class="dispo"><span class="dot"></span><span class="t">DISPONIBLE</span></span>
         <a class="go sm" href="#contact"><span class="lbl-l">Démarrer un projet</span><span class="arr"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"></use></svg></span></a>
       </div>
@@ -964,6 +987,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
     {k:'sec',n:'Sécurité',c:'BONNES PRATIQUES',items:[['@shield','Anti-exploit Roblox'],['@users','Permissions & rôles'],['@key','Variables d\'environnement'],['@check','Validation des entrées']]},
     {k:'other',n:'Autres',c:'EN PLUS',items:[['@spark','IA & prompts'],['@hook','Webhooks'],['@film','Montage vidéo'],['@motion','Motion design']]}
   ];
+  STACK.forEach(function(s){ s.n=_d(s.n); s.c=_d(s.c); s.items.forEach(function(it){ it[1]=_d(it[1]); }); });
   document.getElementById('stackList').innerHTML = STACK.map(function(s,i){
     return '<div class="s-row reveal" style="--d:'+(i*.04)+'s"><div class="s-cat"><span class="ico">'+line(s.k,20)+'</span><div><h3>'+s.n+'</h3><small>'+s.c+' · '+s.items.length+'</small></div></div><div class="s-items">'+
       s.items.map(function(it){ var ic = it[0].charAt(0)==='@' ? '<span style="color:#C3C9D4;display:grid">'+line(it[0].slice(1),16)+'</span>' : brand(it[0],16); return '<span class="pill"><span class="ti">'+ic+'</span>'+esc(it[1])+'</span>'; }).join('')+'</div></div>';
@@ -983,6 +1007,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
     chateau:{title:'Collection château',kicker:'PROJET PERSONNEL · 3D',desc:'Un kit de dix props d\'architecture médiévale pensés pour aller ensemble : fenêtre gothique à vitraux, rosace, fenêtre à volets, fenêtre de tour à balcon, porte de château, trône, lustre en fer forgé, gargouille, torche murale et fontaine. Les concepts et les maillages de base sont générés avec Meshy AI, puis chaque modèle est nettoyé, mis à l\'échelle réelle et rendu dans Blender (Cycles). Chaque pièce existe en rendu final, en argile et en maillage.',rows:[['Pièces','10 props assortis'],['Géométrie','40 000 triangles environ par pièce'],['Textures','PBR : couleur, rugosité, métal, normal'],['Formats','.blend · FBX · GLB'],['Outils','Meshy AI · Blender · Cycles']],tags:['3D','Props','Blender','Meshy AI'],cover:'medias/chateau/cover.webp',media:[['medias/chateau/fenetre-gothique.webp','medias/chateau/t_fenetre-gothique.webp'],['medias/chateau/rosace.webp','medias/chateau/t_rosace.webp'],['medias/chateau/porte.webp','medias/chateau/t_porte.webp'],['medias/chateau/trone.webp','medias/chateau/t_trone.webp'],['medias/chateau/gargouille.webp','medias/chateau/t_gargouille.webp'],['medias/chateau/balcon.webp','medias/chateau/t_balcon.webp'],['medias/chateau/lustre.webp','medias/chateau/t_lustre.webp'],['medias/chateau/fenetre-gothique-argile.webp','medias/chateau/t_fenetre-gothique-argile.webp'],['medias/chateau/fenetre-gothique-maillage.webp','medias/chateau/t_fenetre-gothique-maillage.webp']]},
     coach:{title:'Blender Coach',kicker:'PROJET PERSONNEL · ADD-ON BLENDER',desc:'Un add-on pour Blender 5 qui fait le travail répétitif à ta place et t\'apprend en même temps. Un panneau à 9 onglets : effets VFX en 1 clic (feu, fumée, explosion, aura, éclair, portail, glow…) avec leurs réglages, animations toutes faites et boucles, rigs humain et quadrupède avec IK et cycles de marche, rig Roblox R15 avec animations et export FBX vérifié, plus 21 leçons qui se valident toutes seules et un thème « Améthyste » en 1 clic qui rend l\'interface plus agréable. Un champ « Que veux-tu faire ? » lance la bonne action à partir d\'un mot.',rows:[['Onglets','VFX · Animation · Rig · Roblox · Leçons…'],['Effets VFX','11, avec curseurs reliés aux vrais paramètres'],['Roblox','Rig R15, 5 animations, export FBX'],['Tests','69 tests automatisés dans Blender 5.3'],['Outils','Python · API Blender (bpy) · Mantaflow · Geometry Nodes']],tags:['Python','Blender','Add-on','Roblox'],cover:'medias/blender-coach/cover.webp',media:[['medias/blender-coach/theme.webp','medias/blender-coach/t_theme.webp'],['medias/blender-coach/vfx.webp','medias/blender-coach/t_vfx.webp'],['medias/blender-coach/vfx-panneau.webp','medias/blender-coach/t_vfx-panneau.webp'],['medias/blender-coach/rig.webp','medias/blender-coach/t_rig.webp'],['medias/blender-coach/rig-panneau.webp','medias/blender-coach/t_rig-panneau.webp']]}
   };
+  Object.keys(PROJ).forEach(function(k){ var p=PROJ[k]; p.title=_d(p.title); p.kicker=_d(p.kicker); p.desc=_d(p.desc); p.rows=p.rows.map(function(r){ return [_d(r[0]),_d(r[1])]; }); p.tags=p.tags.map(_d); });
   var modal=document.getElementById('modal'), lastFocus=null;
   function showMedia(p,idx){
     var v=document.getElementById('mView');
@@ -994,8 +1019,8 @@ html.has-cur input,html.has-cur textarea{cursor:text}
     var p=PROJ[key]; if(!p) return; lastFocus=document.activeElement;
     document.getElementById('mKicker').textContent=p.kicker; document.getElementById('mTitle').textContent=p.title; document.getElementById('mDesc').textContent=p.desc;
     document.getElementById('mList').innerHTML=p.rows.map(function(r){return '<li><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></li>';}).join('');
-    document.getElementById('mTags').innerHTML=p.tags.map(function(t){return '<span class="tag">'+esc(t)+'</span>';}).join('')+(p.link?'<a class="ghost" style="height:42px;margin-top:10px;font-size:14px" href="'+p.link+'">Voir le site en ligne ↗</a>':'');
-    var th=p.video?'<button type="button" class="m-th" data-i="-1" aria-label="Voir la vidéo"><img src="'+p.cover+'" alt=""><span class="pi"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l14 8-14 8z"></path></svg></span></button>':'';
+    document.getElementById('mTags').innerHTML=p.tags.map(function(t){return '<span class="tag">'+esc(t)+'</span>';}).join('')+(p.link?'<a class="ghost" style="height:42px;margin-top:10px;font-size:14px" href="'+p.link+'">'+_d('Voir le site en ligne ↗')+'</a>':'');
+    var th=p.video?'<button type="button" class="m-th" data-i="-1" aria-label="'+_d('Voir la vidéo')+'"><img src="'+p.cover+'" alt=""><span class="pi"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l14 8-14 8z"></path></svg></span></button>':'';
     th+=p.media.map(function(f,i){return '<button type="button" class="m-th" data-i="'+i+'" aria-label="Image '+(i+1)+'"><img src="'+f[1]+'" alt="" loading="lazy"></button>';}).join('');
     var tb=document.getElementById('mThumbs'); tb.innerHTML=th; tb.style.display=(p.video?1:0)+p.media.length>1?'':'none';
     tb.onclick=function(e){ var b=e.target.closest('.m-th'); if(b) showMedia(p,Number(b.dataset.i)); };
@@ -1017,18 +1042,19 @@ html.has-cur input,html.has-cur textarea{cursor:text}
     {t:'Collection château',c:['Game dev / 3D'],role:'Direction artistique, génération 3D et rendu',d:'Dix props d\'architecture médiévale : fenêtres gothiques, rosace, porte, trône, gargouille, lustre… Textures PBR, prêts pour Roblox, Unity ou Unreal.',tags:['Blender','Meshy AI','Cycles','PBR'],img:'medias/chateau/cover.webp',p:'chateau'},
     {t:'Blender Coach',c:['Bots'],role:'Conception et développement',d:'Add-on Blender qui automatise les tâches longues en 1 clic, avec son propre thème : 11 effets VFX, rigs humain et animal, cycles de marche, rig et export Roblox R15, 21 leçons guidées.',tags:['Python','Blender','Add-on','Roblox'],img:'medias/blender-coach/cover.webp',p:'coach'}
   ];
+  ITEMS.forEach(function(it){ it.t=_d(it.t); if(it.role) it.role=_d(it.role); it.d=_d(it.d); it.tags=it.tags.map(_d); });
   var cur='Tous', fe=document.getElementById('filters'), gr=document.getElementById('grid'), qi=document.getElementById('q'), ce=document.getElementById('count');
-  fe.innerHTML=CATS.map(function(c){ return '<button class="chip" type="button" aria-pressed="'+(c===cur)+'" data-c="'+c+'">'+c+'</button>'; }).join('');
+  fe.innerHTML=CATS.map(function(c){ return '<button class="chip" type="button" aria-pressed="'+(c===cur)+'" data-c="'+c+'">'+_d(c)+'</button>'; }).join('');
   function setCat(c){ cur=c; fe.querySelectorAll('.chip').forEach(function(x){ x.setAttribute('aria-pressed', x.dataset.c===c); }); render(); }
   fe.addEventListener('click', function(e){ var b=e.target.closest('.chip'); if(b) setCat(b.dataset.c); });
   qi.addEventListener('input', render);
   function render(){
-    if(!ITEMS.length){ fe.style.display='none'; qi.closest('.tools').style.display='none'; gr.innerHTML='<div class="card empty" style="grid-column:1/-1;text-align:center;padding:48px 24px"><h3 style="margin:0 0 8px">Ton projet pourrait être le prochain</h3><p style="margin:0 0 20px;color:var(--muted)">Les réalisations arrivent bientôt. En attendant, parlons de ton idée.</p><a class="ghost" href="#contact">Me contacter</a></div>'; return; }
+    if(!ITEMS.length){ fe.style.display='none'; qi.closest('.tools').style.display='none'; gr.innerHTML='<div class="card empty" style="grid-column:1/-1;text-align:center;padding:48px 24px"><h3 style="margin:0 0 8px">'+_d('Ton projet pourrait être le prochain')+'</h3><p style="margin:0 0 20px;color:var(--muted)">'+_d('Les réalisations arrivent bientôt. En attendant, parlons de ton idée.')+'</p><a class="ghost" href="#contact">'+_d('Me contacter')+'</a></div>'; return; }
     var q=qi.value.trim().toLowerCase();
     var list=ITEMS.filter(function(it){ var cs=[].concat(it.c); var hay=(it.t+' '+it.d+' '+cs.join(' ')+' '+it.tags.join(' ')+' '+(it.role||'')).toLowerCase(); return (cur==='Tous'||cs.indexOf(cur)>-1) && (!q||hay.indexOf(q)>-1); });
-    ce.textContent=(list.length<10?'0':'')+list.length+' RÉSULTAT'+(list.length>1?'S':'');
-    if(!list.length){ gr.innerHTML='<div class="card empty" style="grid-column:1/-1"><p style="margin:0 0 18px;color:var(--muted)">Aucun projet ne correspond à cette recherche.</p><button class="ghost" type="button" id="reset">Afficher tout</button></div>'; document.getElementById('reset').onclick=function(){ qi.value=''; setCat('Tous'); }; return; }
-    gr.innerHTML=list.map(function(it,i){ var med=it.img?'<img src="'+it.img+'" alt="" loading="lazy">'+(it.vid?'<span class="play"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="#0B0D12" aria-hidden="true"><path d="M6 4l14 8-14 8z"></path></svg></i>VIDÉO</span>':''):'<span class="ph">En préparation</span>'; var open=it.p?'<button class="open" type="button" data-p="'+it.p+'" aria-label="Voir le projet '+esc(it.t)+'">':''; return '<article class="card p-card" style="animation-delay:'+(i*.04)+'s">'+open+'<div class="media">'+med+'<span class="badge">'+esc([].concat(it.c)[0])+'</span></div><div class="p-body"><h3>'+esc(it.t)+'</h3>'+(it.role?'<span class="p-role">Mon rôle : <b>'+esc(it.role)+'</b></span>':'')+'<p>'+esc(it.d)+'</p><div class="tags" style="margin-top:6px">'+it.tags.map(function(t){return '<span class="tag">'+esc(t)+'</span>';}).join('')+'</div></div>'+(it.p?'</button>':'')+'</article>'; }).join('');
+    ce.textContent=(list.length<10?'0':'')+list.length+' '+_d('RÉSULTAT')+(list.length>1?'S':'');
+    if(!list.length){ gr.innerHTML='<div class="card empty" style="grid-column:1/-1"><p style="margin:0 0 18px;color:var(--muted)">'+_d('Aucun projet ne correspond à cette recherche.')+'</p><button class="ghost" type="button" id="reset">'+_d('Afficher tout')+'</button></div>'; document.getElementById('reset').onclick=function(){ qi.value=''; setCat('Tous'); }; return; }
+    gr.innerHTML=list.map(function(it,i){ var med=it.img?'<img src="'+it.img+'" alt="" loading="lazy">'+(it.vid?'<span class="play"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="#0B0D12" aria-hidden="true"><path d="M6 4l14 8-14 8z"></path></svg></i>'+_d('VIDÉO')+'</span>':''):'<span class="ph">'+_d('En préparation')+'</span>'; var open=it.p?'<button class="open" type="button" data-p="'+it.p+'" aria-label="'+_d('Voir le projet')+' '+esc(it.t)+'">':''; return '<article class="card p-card" style="animation-delay:'+(i*.04)+'s">'+open+'<div class="media">'+med+'<span class="badge">'+esc(_d([].concat(it.c)[0]))+'</span></div><div class="p-body"><h3>'+esc(it.t)+'</h3>'+(it.role?'<span class="p-role">'+_d('Mon rôle :')+' <b>'+esc(it.role)+'</b></span>':'')+'<p>'+esc(it.d)+'</p><div class="tags" style="margin-top:6px">'+it.tags.map(function(t){return '<span class="tag">'+esc(t)+'</span>';}).join('')+'</div></div>'+(it.p?'</button>':'')+'</article>'; }).join('');
   }
   render();
 
@@ -1059,6 +1085,22 @@ html.has-cur input,html.has-cur textarea{cursor:text}
       game:{kind:'gmod',console:'Console serveur',hp:[35,100],say:'!heal',chat:['Tu as été soigné.'],out:[['','Player1 used !heal','']]}}
   };
   DEMOS.typescript.code[10]='): Promise<void> {';
+  if (window.NEOVV_LANG==='en'){
+    var EN_DEMOS={
+      javascript:{file:'src/commands/profile.js',ctx:'Discord bot',cmd:'/profile',opts:[['/profile','Shows your player card'],['/leaderboard','Top players'],['/help','List of commands']],
+        code:['import { SlashCommandBuilder, EmbedBuilder } from "discord.js";','import { getPlayer } from "../data/players.js";','','export const data = new SlashCommandBuilder()','  .setName("profile")','  .setDescription("Shows your player card");','','export async function execute(interaction) {','  const player = await getPlayer(interaction.user.id);','','  const embed = new EmbedBuilder()','    .setColor(0x22d3ee)','    .setTitle(`${player.name}\'s card`)','    .addFields(','      { name: "Level", value: `${player.level}`, inline: true },','      { name: "XP", value: `${player.xp}`, inline: true },','      { name: "Class", value: player.class, inline: true }','    )','    .setFooter({ text: "Bot made by Neovv" });','','  await interaction.reply({ embeds: [embed] });','}'],
+        embed:'<h4>Player\'s card</h4><div class="fields"><div><span>Level</span><b id="cnt1">0</b></div><div><span>XP</span><b id="cnt2">0</b></div><div><span>Class</span><b>Developer</b></div></div><footer>Bot made by Neovv</footer>'},
+      typescript:{file:'src/commands/leaderboard.ts',ctx:'Discord bot',cmd:'/leaderboard',opts:[['/leaderboard','Top 3 players on the server'],['/profile','Shows your player card'],['/help','List of commands']],
+        code:['import { SlashCommandBuilder, EmbedBuilder } from "discord.js";','import type { ChatInputCommandInteraction } from "discord.js";','import { topPlayers, type Player } from "../data/leaderboard";','','export const data = new SlashCommandBuilder()','  .setName("leaderboard")','  .setDescription("Top 3 players on the server");','','export async function execute(','  interaction: ChatInputCommandInteraction','): Promise<void> {','  const top: Player[] = await topPlayers(3);','  const lines = top.map((p, i) => `#${i + 1}  ${p.name} · ${p.xp} XP`);','','  const embed = new EmbedBuilder()','    .setColor(0x22d3ee)','    .setTitle("Server leaderboard")','    .setDescription(lines.join("\\n"));','','  await interaction.reply({ embeds: [embed] });','}'],
+        embed:'<h4>Server leaderboard</h4><div class="e-lines"><div><span>#1</span>Kairo · 18,240 XP</div><div><span>#2</span>Lunae · 15,900 XP</div><div><span>#3</span>Player · 12,480 XP</div></div>'},
+      python:{file:'cogs/tickets.py',ctx:'Discord bot · discord.py',cmd:'/ticket',opts:[['/ticket','Opens a support ticket'],['/close','Closes the ticket'],['/help','List of commands']],
+        code:['import discord','from discord import app_commands','from discord.ext import commands','','','class Tickets(commands.Cog):','    def __init__(self, bot: commands.Bot):','        self.bot = bot','        self.counter = 41','','    @app_commands.command(name="ticket", description="Opens a ticket")','    async def ticket(self, interaction: discord.Interaction):','        self.counter += 1','        name = f"ticket-{self.counter:04d}"','        channel = await interaction.guild.create_text_channel(name)','','        embed = discord.Embed(','            title=f"Ticket #{self.counter:04d} opened",','            description=f"Head over to {channel.mention}.",','            color=0x22D3EE,','        )','        await interaction.response.send_message(embed=embed, ephemeral=True)','','','async def setup(bot: commands.Bot):','    await bot.add_cog(Tickets(bot))'],
+        embed:'<h4>Ticket #0042 opened</h4><p class="e-desc" style="margin:0">Head over to <span style="color:var(--accent)">#ticket-0042</span>.</p><footer>Only you can see this</footer>'},
+      lua:{code:['local HEAL_AMOUNT = 100','local COOLDOWN = 60','','hook.Add("PlayerSay", "HealCommand", function(ply, text)','\tif string.lower(text) ~= "!heal" then return end','','\tlocal nextUse = ply.NextHeal or 0','\tif CurTime() < nextUse then','\t\tply:ChatPrint("Wait " .. math.ceil(nextUse - CurTime()) .. "s before healing again.")','\t\treturn ""','\tend','','\tply:SetHealth(math.min(ply:GetMaxHealth(), HEAL_AMOUNT))','\tply.NextHeal = CurTime() + COOLDOWN','\tply:ChatPrint("You have been healed.")','\tprint(ply:Nick() .. " used !heal")','','\treturn ""','end)']}
+    };
+    Object.keys(EN_DEMOS).forEach(function(k){ var e=EN_DEMOS[k]; Object.keys(e).forEach(function(f){ DEMOS[k][f]=e[f]; }); });
+    DEMOS.lua.game.console='Server console'; DEMOS.lua.game.chat=['You have been healed.'];
+  }
   var ORDER=['javascript','typescript','python','luau','lua'];
   var curLang='javascript';
   function hl(src,lang){
@@ -1085,7 +1127,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
   var timers=[], started=false;
   function later(fn,ms){ timers.push(setTimeout(fn,ms)); }
   function setSt(t,ok){ var st=$('st'); st.querySelector('span').textContent=t; st.classList.toggle('ok',!!ok); }
-  function count(el,from,to,dur){ if(dur===undefined){dur=to;to=from;from=0;} var t0=performance.now(); (function step(n){ var k=Math.min(1,(n-t0)/dur); el.textContent=Math.round(from+(to-from)*(1-Math.pow(1-k,3))).toLocaleString('fr-FR'); if(k<1) requestAnimationFrame(step); })(t0); }
+  function count(el,from,to,dur){ if(dur===undefined){dur=to;to=from;from=0;} var t0=performance.now(); (function step(n){ var k=Math.min(1,(n-t0)/dur); el.textContent=Math.round(from+(to-from)*(1-Math.pow(1-k,3))).toLocaleString(window.NEOVV_LANG==='en'?'en-US':'fr-FR'); if(k<1) requestAnimationFrame(step); })(t0); }
   function crumb(path){ var p=path.split('/'); return p.map(function(x,i){ return i===p.length-1 ? '<b>'+esc(x)+'</b>' : esc(x)+' <i>/</i> '; }).join(''); }
   function buildMenu(){
     $('langMenu').innerHTML=ORDER.map(function(k){ return '<button type="button" class="lang-opt" role="option" aria-selected="'+(k===curLang)+'" data-l="'+k+'">'+brand(k,15)+LANGS[k].n+'<small>'+esc(DEMOS[k].ctx)+'</small></button>'; }).join('');
@@ -1101,17 +1143,17 @@ html.has-cur input,html.has-cur textarea{cursor:text}
     timers.forEach(clearTimeout); timers=[];
     var chat=d.mode==='chat';
     $('chatView').hidden=!chat; $('gameView').hidden=chat;
-    $('sideTitle').innerHTML = chat ? '<span>#</span>commandes' : 'Aperçu en jeu';
-    $('sideTag').textContent = chat ? 'SERVEUR DE TEST' : 'PLAYTEST';
+    $('sideTitle').innerHTML = chat ? _d('<span>#</span>commandes') : _d('Aperçu en jeu');
+    $('sideTag').textContent = chat ? _d('SERVEUR DE TEST') : 'PLAYTEST';
     ['toast','m1','m2','pop'].forEach(function(id){ $(id).classList.remove('show'); });
     $('emptyChat').style.opacity='1'; $('typed').innerHTML=''; $('plh').style.display=''; $('kbd').classList.remove('press');
-    $('plh').textContent='Envoyer un message dans #commandes';
+    $('plh').textContent=_d('Envoyer un message dans #commandes');
     if(chat){
       $('usedCmd').textContent=d.cmd; $('embed').innerHTML=d.embed;
       $('popList').innerHTML=d.opts.map(function(o,i){ return '<div class="opt'+(i===0?' on':'')+'"><b>'+esc(o[0])+'</b><span>'+esc(o[1])+'</span></div>'; }).join('');
     } else {
       var g=d.game, rb=g.kind==='roblox';
-      $('gameWait').style.opacity='1'; $('gameWait').textContent='En attente du lancement…';
+      $('gameWait').style.opacity='1'; $('gameWait').textContent=_d('En attente du lancement…');
       $('consoleH').textContent=g.console.toUpperCase();
       $('plist').style.display=rb?'':'none'; $('ghp').style.display=rb?'none':''; $('gsay').style.display=rb?'none':'';
       $('gsay').classList.remove('show'); $('gsayTxt').textContent='';
@@ -1124,7 +1166,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
   function log(l){ var d=document.createElement('div'); d.innerHTML=(l[0]?'<time>'+l[0]+'</time>':'')+esc(l[1])+(l[2]?'<span class="src2">-  '+esc(l[2])+'</span>':''); $('out').appendChild(d); requestAnimationFrame(function(){ d.classList.add('show'); }); }
   function play(){
     var d=DEMOS[curLang], CODE=d.code.join('\n');
-    resetSide(d); $('crumb').innerHTML=crumb(d.file); setSt('Écriture…');
+    resetSide(d); $('crumb').innerHTML=crumb(d.file); setSt(_d('Écriture…'));
     var srcEl=$('src'), lnEl=$('ln'), box=$('codeBox'), i=reduce?CODE.length:0;
     (function tick(){
       i=Math.min(CODE.length,i+3);
@@ -1138,8 +1180,8 @@ html.has-cur input,html.has-cur textarea{cursor:text}
     })();
   }
   function runChat(d){
-    setSt('Déploiement…');
-    later(function(){ setSt('Commande déployée',true); $('toastTxt').textContent='Commande '+d.cmd+' déployée'; $('toast').classList.add('show'); },800);
+    setSt(_d('Déploiement…'));
+    later(function(){ setSt(_d('Commande déployée'),true); $('toastTxt').textContent=_d('Commande')+' '+d.cmd+' '+_d('déployée'); $('toast').classList.add('show'); },800);
     later(function(){ $('toast').classList.remove('show'); $('plh').style.display='none'; $('typed').innerHTML='<b>/</b>'; $('pop').classList.add('show'); typeCmd(d,1); },2300);
   }
   function typeCmd(d,n){
@@ -1150,8 +1192,8 @@ html.has-cur input,html.has-cur textarea{cursor:text}
   }
   function runGame(d){
     var g=d.game;
-    setSt('Lancement du test…'); $('gameWait').textContent='Lancement du serveur local…';
-    later(function(){ $('gameWait').style.opacity='0'; setSt('Test en cours',true); },1000);
+    setSt(_d('Lancement du test…')); $('gameWait').textContent=_d('Lancement du serveur local…');
+    later(function(){ $('gameWait').style.opacity='0'; setSt(_d('Test en cours'),true); },1000);
     if(g.kind==='roblox'){
       later(function(){ count($('plVal'),g.stat[1],g.stat[2],700); log(g.out[0]); },1700);
     } else {
@@ -1172,6 +1214,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
     delai:['Urgent','1 à 2 semaines','Flexible'],
     via:['Discord','E-mail']
   };
+  Object.keys(OPTS).forEach(function(k){ OPTS[k]=OPTS[k].map(_d); });
   var sel={type:null,budget:null,delai:null,via:'Discord'};
   document.querySelectorAll('.opts').forEach(function(box){
     var key=box.dataset.key;
@@ -1179,7 +1222,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
     box.addEventListener('click', function(e){
       var b=e.target.closest('.chip'); if(!b) return;
       sel[key]=b.dataset.v; box.querySelectorAll('.chip').forEach(function(x){ x.setAttribute('aria-pressed', x===b); });
-      if(key==='via'){ var h=$('how'); h.type=sel.via==='E-mail'?'email':'text'; h.placeholder=sel.via==='E-mail'?'ton@email.com':'Ton pseudo Discord'; h.setAttribute('aria-label',h.placeholder); }
+      if(key==='via'){ var h=$('how'); h.type=sel.via===OPTS.via[1]?'email':'text'; h.placeholder=sel.via===OPTS.via[1]?_d('ton@email.com'):_d('Ton pseudo Discord'); h.setAttribute('aria-label',h.placeholder); }
       upd();
     });
   });
@@ -1187,19 +1230,19 @@ html.has-cur input,html.has-cur textarea{cursor:text}
   function upd(){
     setR('r-type',sel.type); setR('r-budget',sel.budget); setR('r-delai',sel.delai);
     var h=$('how').value.trim(); setR('r-how', h ? sel.via+' · '+h : '');
-    var m=$('msg').value.trim(); $('r-msg').textContent = m || 'Ton idée apparaîtra ici.';
+    var m=$('msg').value.trim(); $('r-msg').textContent = m || _d('Ton idée apparaîtra ici.');
   }
   $('msg').addEventListener('input',upd); $('how').addEventListener('input',upd);
-  function briefText(){ return 'Nouveau brief — Portfolio Neovv\nProjet : '+(sel.type||'?')+'\nBudget : '+(sel.budget||'?')+'\nDélai : '+(sel.delai||'?')+'\nContact : '+sel.via+' · '+$('how').value.trim()+'\n\n'+$('msg').value.trim(); }
+  function briefText(){ var en=window.NEOVV_LANG==='en'; return (en?'New brief — Neovv portfolio\nProject: ':'Nouveau brief — Portfolio Neovv\nProjet : ')+(sel.type||'?')+(en?'\nBudget: ':'\nBudget : ')+(sel.budget||'?')+(en?'\nDeadline: ':'\nDélai : ')+(sel.delai||'?')+(en?'\nContact: ':'\nContact : ')+sel.via+' · '+$('how').value.trim()+'\n\n'+$('msg').value.trim(); }
   $('form').addEventListener('submit', function(e){
     e.preventDefault(); var note=$('note'), miss=[];
-    if(!sel.type) miss.push('le type de projet'); if(!$('msg').value.trim()) miss.push('ton idée'); if(!$('how').value.trim()) miss.push('ton contact');
+    if(!sel.type) miss.push(_d('le type de projet')); if(!$('msg').value.trim()) miss.push(_d('ton idée')); if(!$('how').value.trim()) miss.push(_d('ton contact'));
     note.classList.add('show');
-    if(miss.length){ note.textContent='Il manque encore : '+miss.join(', ')+'.'; return; }
-    note.innerHTML='L\'envoi direct sera activé à la mise en ligne du site. En attendant, copie ton brief et envoie-le-moi sur Discord : <b>y._.okoso</b>.<br><button type="button" class="ghost" id="copy">Copier le brief</button>';
+    if(miss.length){ note.textContent=_d('Il manque encore : ')+miss.join(', ')+'.'; return; }
+    note.innerHTML=_d('L\'envoi direct sera activé à la mise en ligne du site. En attendant, copie ton brief et envoie-le-moi sur Discord : <b>y._.okoso</b>.')+'<br><button type="button" class="ghost" id="copy">'+_d('Copier le brief')+'</button>';
     $('copy').addEventListener('click', function(){
       var b=this;
-      try{ navigator.clipboard.writeText(briefText()).then(function(){ b.textContent='Brief copié ✓'; }, function(){ b.textContent='Copie impossible ici'; }); }catch(err){ b.textContent='Copie impossible ici'; }
+      try{ navigator.clipboard.writeText(briefText()).then(function(){ b.textContent=_d('Brief copié ✓'); }, function(){ b.textContent=_d('Copie impossible ici'); }); }catch(err){ b.textContent=_d('Copie impossible ici'); }
     });
   });
 
@@ -1213,6 +1256,26 @@ html.has-cur input,html.has-cur textarea{cursor:text}
   <div class="ch-quick" id="ch-quick"></div>
   <form class="ch-form" id="ch-form"><input id="ch-in" maxlength="300" placeholder="Pose ta question…" aria-label="Ta question" autocomplete="off"><button type="submit" aria-label="Envoyer"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"></use></svg></button></form>
 </div>
+<script>
+(function(){
+  var L=window.NEOVV_LANG||'fr';
+  document.querySelectorAll('.sitelang button').forEach(function(b){
+    b.setAttribute('aria-pressed', String(b.dataset.lang===L));
+    b.addEventListener('click', function(){
+      if (b.dataset.lang===L) return;
+      try { localStorage.setItem('neovv_lang', b.dataset.lang); } catch(e){}
+      var u=new URL(location.href); u.searchParams.delete('lang'); if (u.toString()===location.href) location.reload(); else location.replace(u.toString());
+    });
+  });
+  if (L!=='en') return;
+  var D=window.NEOVV_DICT, H=window.NEOVV_HTML;
+  Object.keys(H).forEach(function(sel){ document.querySelectorAll(sel).forEach(function(el){ el.innerHTML=H[sel]; }); });
+  var w=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {acceptNode:function(n){ var p=n.parentNode&&n.parentNode.nodeName; return (p==='SCRIPT'||p==='STYLE')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT; }});
+  var n, todo=[]; while((n=w.nextNode())) todo.push(n);
+  todo.forEach(function(n){ var v=n.nodeValue, k=v.trim(); if (k && Object.prototype.hasOwnProperty.call(D,k)) n.nodeValue=v.replace(k, D[k]); });
+  document.querySelectorAll('[placeholder],[aria-label],[title]').forEach(function(el){ ['placeholder','aria-label','title'].forEach(function(a){ var v=el.getAttribute(a); if (v && Object.prototype.hasOwnProperty.call(D,v)) el.setAttribute(a, D[v]); }); });
+})();
+</script>
 <script>(function(){
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var fine = matchMedia('(pointer: fine)').matches;
@@ -1287,6 +1350,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
   /* ---------- progression + repère de section + frise ---------- */
   var prog=$('#progress'), ind=$('#sec-ind'), tl=$('.timeline');
   var SECS=[['accueil','Accueil'],['stack','Stack'],['demo','Démo'],['catalogue','Projets'],['construis','Services'],['parcours','Parcours'],['avis','Avis'],['contact','Contact']].filter(function(s){ return document.getElementById(s[0]); });
+  SECS.forEach(function(x){ x[1]=_d(x[1]); });
   var curIdx=-1;
   function onScroll(){
     var h=document.documentElement.scrollHeight-innerHeight, y=scrollY, p=h>0?y/h:0;
@@ -1353,23 +1417,23 @@ html.has-cur input,html.has-cur textarea{cursor:text}
   var PUBLISHED = [];   // avis validés : ils viendront du serveur
   var PKEY='neovv_avis_attente';
   var STAR='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.3l-5.6 2.9 1.1-6.3L2.9 9.5l6.3-.9z"/></svg>';
-  function stars(n){ var s='<span class="stars" aria-label="'+n+' étoiles sur 5">'; for (var i=1;i<=5;i++) s+='<span class="'+(i<=n?'on':'')+'">'+STAR+'</span>'; return s+'</span>'; }
+  function stars(n){ var s='<span class="stars" aria-label="'+n+_d(' étoiles sur 5')+'">'; for (var i=1;i<=5;i++) s+='<span class="'+(i<=n?'on':'')+'">'+STAR+'</span>'; return s+'</span>'; }
   function initials(n){ return (n.replace(/[^\p{L}\p{N} ]/gu,'').trim().split(/\s+/).map(function(w){return w[0];}).join('').slice(0,2)||'?').toUpperCase(); }
-  function fmtDate(t){ return new Date(t).toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'}); }
+  function fmtDate(t){ return new Date(t).toLocaleDateString(window.NEOVV_LANG==='en'?'en-GB':'fr-FR',{day:'numeric',month:'short',year:'numeric'}); }
   function pending(){ try { var a=JSON.parse(localStorage.getItem(PKEY)||'[]'); return Array.isArray(a)?a:[]; } catch(e){ return []; } }
   var list=$('#rv-list'), big=$('#rv-big'), sumStars=$('#rv-stars'), sumTxt=$('#rv-sum');
   function renderReviews(){
     if (!list) return;
     var pub=PUBLISHED, pen=pending();
-    if (pub.length){ var avg=pub.reduce(function(s,r){return s+r.note;},0)/pub.length; big.textContent=avg.toFixed(1).replace('.',','); sumStars.innerHTML=stars(Math.round(avg)); sumTxt.textContent=pub.length+' AVIS VÉRIFIÉ'+(pub.length>1?'S':''); }
-    else { big.textContent='—'; sumStars.innerHTML=stars(0); sumTxt.textContent='AUCUN AVIS POUR L\'INSTANT'; }
+    if (pub.length){ var avg=pub.reduce(function(s,r){return s+r.note;},0)/pub.length; big.textContent=avg.toFixed(1).replace('.',','); sumStars.innerHTML=stars(Math.round(avg)); sumTxt.textContent=pub.length+_d(' AVIS VÉRIFIÉ')+(pub.length>1?'S':''); }
+    else { big.textContent='—'; sumStars.innerHTML=stars(0); sumTxt.textContent=_d('AUCUN AVIS POUR L\'INSTANT'); }
     var all=pen.map(function(r){ r.p=1; return r; }).concat(pub);
-    if (!all.length){ list.innerHTML='<div class="card rv-empty"><h3>Sois le premier à donner ton avis</h3><p>Tu as travaillé avec moi ? Ton retour aide les prochains clients.</p></div>'; return; }
-    list.innerHTML=all.map(function(r,i){ return '<article class="card rv-card" style="animation-delay:'+(i*.05)+'s">'+(r.p?'<span class="rv-pend">En attente de validation</span>':'')+stars(r.note)+'<p>'+esc(r.text)+'</p><div class="rv-who"><span class="rv-av">'+esc(initials(r.name))+'</span><div><b>'+esc(r.name)+'</b><small>'+esc(r.type)+' · '+fmtDate(r.date)+'</small></div></div></article>'; }).join('');
+    if (!all.length){ list.innerHTML='<div class="card rv-empty"><h3>'+_d('Sois le premier à donner ton avis')+'</h3><p>'+_d('Tu as travaillé avec moi ? Ton retour aide les prochains clients.')+'</p></div>'; return; }
+    list.innerHTML=all.map(function(r,i){ return '<article class="card rv-card" style="animation-delay:'+(i*.05)+'s">'+(r.p?'<span class="rv-pend">'+_d('En attente de validation')+'</span>':'')+stars(r.note)+'<p>'+esc(r.text)+'</p><div class="rv-who"><span class="rv-av">'+esc(initials(r.name))+'</span><div><b>'+esc(r.name)+'</b><small>'+esc(r.type)+' · '+fmtDate(r.date)+'</small></div></div></article>'; }).join('');
   }
   var rate=$('#rv-rate'), note=0;
   if (rate){
-    rate.innerHTML=[1,2,3,4,5].map(function(i){ return '<button type="button" data-n="'+i+'" aria-label="'+i+' étoile'+(i>1?'s':'')+'">'+STAR+'</button>'; }).join('');
+    rate.innerHTML=[1,2,3,4,5].map(function(i){ return '<button type="button" data-n="'+i+'" aria-label="'+i+_d(' étoile')+(i>1?'s':'')+'">'+STAR+'</button>'; }).join('');
     var paint=function(n){ $$('button',rate).forEach(function(b){ b.classList.toggle('on',+b.dataset.n<=n); }); };
     rate.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return; note=+b.dataset.n; paint(note); });
     rate.addEventListener('mouseover',function(e){ var b=e.target.closest('button'); if(b) paint(+b.dataset.n); });
@@ -1378,15 +1442,15 @@ html.has-cur input,html.has-cur textarea{cursor:text}
     $('#rv-form').addEventListener('submit',function(e){
       e.preventDefault();
       var name=$('#rv-name').value.trim(), type=$('#rv-type').value, text=txt.value.trim(), err=$('#rv-err');
-      if (!note) return err.textContent='Choisis une note.';
-      if (name.length<2) return err.textContent='Indique ton pseudo.';
-      if (text.length<10) return err.textContent='Écris au moins quelques mots (10 caractères).';
+      if (!note) return err.textContent=_d('Choisis une note.');
+      if (name.length<2) return err.textContent=_d('Indique ton pseudo.');
+      if (text.length<10) return err.textContent=_d('Écris au moins quelques mots (10 caractères).');
       err.textContent='';
       var rv={name:name.slice(0,40),type:type,text:text.slice(0,400),note:note,date:Date.now()};
       if (REVIEWS_API){ fetch(REVIEWS_API+'/api/reviews',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(rv)}).catch(function(){}); }
       var a=pending(); a.unshift(rv); try { localStorage.setItem(PKEY,JSON.stringify(a.slice(0,5))); } catch(e){}
       e.target.reset(); note=0; paint(0); cnt.textContent='0 / 400'; renderReviews();
-      var btn=$('#rv-form .go .lbl'); btn.textContent='Merci pour ton avis !'; setTimeout(function(){ btn.textContent='Publier mon avis'; },2600);
+      var btn=$('#rv-form .go .lbl'); btn.textContent=_d('Merci pour ton avis !'); setTimeout(function(){ btn.textContent=_d('Publier mon avis'); },2600);
     });
   }
   renderReviews();
@@ -1397,7 +1461,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
   function norm(s){ return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9€ ]/g,' '); }
   function go(id){ return {t:'btn',l:id[1],a:function(){ closeChat(); var el=document.getElementById(id[0]); if(el) el.scrollIntoView({behavior:reduce?'auto':'smooth'}); }}; }
   var DISCORD={t:'link',l:'Discord · y._.okoso',h:'https://discord.com/users/1479720590465306624'};
-  var BRIEF=go(['contact','Envoyer un brief']), PROJ=go(['catalogue','Voir les projets']), AVIS=go(['avis','Voir les avis']), SERV=go(['construis','Voir les services']);
+  var BRIEF=go(['contact',_d('Envoyer un brief')]), PROJ=go(['catalogue',_d('Voir les projets')]), AVIS=go(['avis',_d('Voir les avis')]), SERV=go(['construis',_d('Voir les services')]);
   var INTENTS=[
     {k:['bonjour','salut','slt','yo','hello','coucou','hey','bonsoir','wesh'],r:['Salut ! Je suis l\'assistant de Neovv. Je peux te renseigner sur ses services, les délais, le paiement ou la façon de lancer un projet. Qu\'est-ce que tu veux savoir ?']},
     {k:['humain','ia','robot','vrai personne','chatgpt','bot toi','tu es qui','t es qui','qui es tu'],r:['Je suis un assistant à réponses automatiques : pas une IA, juste des réponses préparées par Neovv. Pour une vraie discussion, écris-lui directement.'],a:[DISCORD,BRIEF]},
@@ -1422,6 +1486,32 @@ html.has-cur input,html.has-cur textarea{cursor:text}
   ];
   var FALLBACK={r:['Je n\'ai pas de réponse toute prête pour ça. Le mieux, c\'est de demander directement à Neovv : il répond vite.'],a:[DISCORD,BRIEF]};
   var QUICK=[['Tes services ?','Quels services tu proposes ?'],['Les prix','Combien ça coûte ?'],['Le paiement','Comment se passe le paiement ?'],['Les délais','Quels sont les délais ?'],['Commander','Comment commander ?'],['Contact','Comment te contacter ?']];
+  if (window.NEOVV_LANG==='en'){
+    INTENTS=[
+      {k:['hello','hi','hey','yo','good morning','good evening','sup','bonjour','salut'],r:['Hi! I\'m Neovv\'s assistant. I can tell you about his services, turnaround times, payment or how to start a project. What would you like to know?']},
+      {k:['human','ai','robot','real person','chatgpt','are you a bot','who are you','what are you'],r:['I\'m an assistant with automated answers: not an AI, just replies written in advance by Neovv. For a real conversation, message him directly.'],a:[DISCORD,BRIEF]},
+      {k:['thanks','thank you','thx','ty','great','perfect','awesome','cool'],r:['You\'re welcome! If you have another question, I\'m here.']},
+      {k:['service','services','offer','what do you do','what can you do','skills','skill','do you make','can you make'],r:['Neovv works on:<ul><li>Roblox scripts and systems (Luau)</li><li>Roblox interfaces</li><li>Discord bots and servers</li><li>websites</li><li>graphic design, motion design and video editing</li><li>Minecraft maps and lobbies</li><li>3D models and Blender tools</li></ul>'],a:[SERV,BRIEF]},
+      {w:.8,k:['roblox','luau','lua','script','scripts','system','systems','map','maps','game','games','studio','gui','interface','ui'],r:['On Roblox: Luau systems (combat, inventory, shop, data saving…), interfaces built for PC and mobile, and maps. Everything is tested before delivery.'],a:[BRIEF]},
+      {w:.9,k:['minecraft','mc','worldedit','fawe','schematic','lobby','spawn'],r:['On Minecraft: maps and lobbies for servers, generated with scripts and placed with WorldEdit. Example: the Greek city lobby, in the projects.'],a:[PROJ,BRIEF]},
+      {w:.9,k:['3d','blender','model','models','modeling','modelling','props','prop','asset','assets','meshy','castle','window','addon','add-on','vfx','rig','rigging','fbx','glb'],r:['On 3D: props and models for games (Roblox, Unity, Unreal), with PBR textures and rendered in Blender. Example: the <b>castle collection</b>, ten medieval pieces. Neovv also built <b>Blender Coach</b>, an add-on that handles VFX, rigs, walk cycles and Roblox export in one click. Both are in the projects.'],a:[PROJ,BRIEF]},
+      {w:.8,k:['discord','bot','bots','server','ticket','tickets','moderation','channel','role','roles'],r:['On Discord: custom bots (tickets, moderation, economy, slash commands…) and complete servers with channels, roles and permissions.'],a:[BRIEF]},
+      {w:.8,k:['site','sites','website','websites','web','html','page','landing'],r:['On the web: fast, clean, mobile-friendly showcase sites and portfolios, like this one.'],a:[BRIEF]},
+      {w:.8,k:['graphic','graphics','logo','logos','thumbnail','thumbnails','banner','banners','visuals','editing','video','videos','motion','gfx','design','icon'],r:['On the visual side: logos, banners, thumbnails, animated intros and video edits for your socials.'],a:[BRIEF]},
+      {w:1.2,k:['price','prices','pricing','rate','rates','how much','cost','costs','expensive','budget','€','euro','dollar','quote'],r:['Every project is different, so everything is quoted individually. Describe your project in the brief form, with your budget: Neovv replies with a clear price before starting, with no commitment.'],a:[BRIEF]},
+      {w:1.3,k:['payment','pay','paying','deposit','paypal','robux','bank transfer','upfront'],r:['Payment is split in two: a <b>40% deposit</b> to start, then the rest on delivery. The payment method is agreed together when you get the quote.'],a:[BRIEF]},
+      {w:1.3,k:['how long','deadline','time','duration','when','fast','urgent','quick','asap','week','weeks','days'],r:['It depends on the size of the project. The timeline is always agreed before starting, and you can mention in the brief if it\'s urgent.'],a:[BRIEF]},
+      {w:1.1,k:['order','commission','start','begin','hire','work with','get started','project'],r:['It\'s simple:<ul><li>you send your brief</li><li>Neovv replies with a quote and a timeline</li><li>a 40% deposit to get started</li><li>delivery, then the rest of the payment</li></ul>'],a:[BRIEF]},
+      {k:['contact','reach','message','dm','username','email','mail','talk'],r:['The fastest way is Discord: <b>y._.okoso</b>. You can also fill in the brief, he usually replies within a few hours.'],a:[DISCORD,BRIEF]},
+      {k:['portfolio','example','examples','projects','work','previous','past work','reference'],r:['Latest work:<ul><li><b>Castle collection</b>: ten textured medieval 3D props, rendered in Blender</li><li><b>Blender Coach</b>: a Blender add-on (VFX, rigs, animation, Roblox export)</li><li><b>Greek city lobby</b>: a Minecraft map for a private server</li></ul>It\'s all in the projects. For more examples, Neovv can show you some on Discord.'],a:[PROJ,DISCORD]},
+      {k:['available','availability','free','busy','open'],r:['Yes, Neovv is currently available for new projects.'],a:[BRIEF]},
+      {k:['review','reviews','rating','feedback','testimonial'],r:['You can read client reviews, or leave your own if you\'ve already worked with Neovv.'],a:[AVIS]},
+      {k:['english','french','language','languages','speak'],r:['Neovv works in English and French.']},
+      {k:['neovv','experience','background','since','age','who is'],r:['Neovv has been coding Discord bots since 2022, building in Roblox Studio since 2023 and making maps for games since 2024. He went freelance in 2026.'],a:[go(['parcours','See journey'])]}
+    ];
+    FALLBACK={r:['I don\'t have a ready-made answer for that. The best thing is to ask Neovv directly: he replies quickly.'],a:[DISCORD,BRIEF]};
+    QUICK=[['Your services?','What services do you offer?'],['Pricing','How much does it cost?'],['Payment','How does payment work?'],['Timelines','How long does it take?'],['How to order','How do I order?'],['Contact','How can I contact you?']];
+  }
   function match(q){
     var n=' '+norm(q)+' ', best=null, bs=0;
     INTENTS.forEach(function(it){ var s=0; it.k.forEach(function(k){ var kk=' '+norm(k)+' '; if (n.indexOf(kk)>-1) s+=2+k.length/10; else if (k.length>4 && n.indexOf(norm(k))>-1) s+=1; }); s*=(it.w||1); if (s>bs){ bs=s; best=it; } });
@@ -1440,7 +1530,7 @@ html.has-cur input,html.has-cur textarea{cursor:text}
     var ty=document.createElement('div'); ty.className='cm bot typing'; ty.innerHTML='<i></i><i></i><i></i>'; body.appendChild(ty); body.scrollTop=body.scrollHeight;
     setTimeout(function(){ ty.remove(); add('bot',txt,it.a); busy=false; form.querySelector('button').disabled=false; }, reduce?100:Math.min(1300,450+txt.length*4));
   }
-  function welcome(){ body.innerHTML=''; add('bot','Salut ! 👋 Je suis l\'assistant de Neovv, avec des réponses préparées. Choisis une question ci-dessous ou écris la tienne.'); }
+  function welcome(){ body.innerHTML=''; add('bot',_d('Salut ! 👋 Je suis l\'assistant de Neovv, avec des réponses préparées. Choisis une question ci-dessous ou écris la tienne.')); }
   quick.innerHTML=QUICK.map(function(q,i){ return '<button type="button" data-i="'+i+'">'+q[0]+'</button>'; }).join('');
   quick.addEventListener('click',function(e){ var b=e.target.closest('button'); if(b) reply(QUICK[+b.dataset.i][1]); });
   form.addEventListener('submit',function(e){ e.preventDefault(); var v=inp.value.trim(); if(!v) return; inp.value=''; reply(v.slice(0,300)); });
